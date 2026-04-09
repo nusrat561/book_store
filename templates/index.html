@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Book Store</title>
+</head>
+<body>
+    <h1>Welcome to My Book Store</h1>
+    <ul>
+        {% for book in books %}
+            <li>{{ book.id }}. {{ book.title }} by {{ book.author }} - Rs.{{ book.price }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/add">Add a New Book</a>
+</body>
+</html>
